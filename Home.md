@@ -24,7 +24,7 @@ To begin with:
 3) Install Spring Tool Suite: You can install Spring Tool Suite by clicking [here](https://spring.io/tools/sts/legacy). This page would give you a list of all the versions of the Spring Tool Suite along with installables for different operating systems as well. You can select any version of STS 3.8.2 or higher and the version for your appropriate operating system. Clicking on the appropriate version would download the zip package for you. Unzip the downloaded package and open the folder and execute the STS.exe file to launch Spring Tool Suite on your machine.
 
 ---
-Getting Started with the Project Setup
+**Getting Started with the Project Setup**
 
 After downloading the required software, you now need to clone the backend repository to get the backend project. Before you proceed with cloning the repository, you need to install git in your system. You can access git from user-interface or through command line interface as well. 
 
