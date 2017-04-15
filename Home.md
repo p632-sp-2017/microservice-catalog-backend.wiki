@@ -31,7 +31,22 @@ After downloading the required software, you now need to clone the backend repos
 Steps:-
 1) Open git using the command line tool. Go to the destination folder in your computer where you want to checkout the project.
 
-2) Type git clone https://github.com/p632-sp-2017/microservice-catalog-backend.git to clone the backend repository. This will download the entire repository on your destination path.
+2) Type git clone https://github.com/p632-sp-2017/microservice-catalog-backend.git . This command will clone the backend repository. This will download the entire repository on your destination path.
 
-3) 
+3) After cloning the entire project, you can want to launch the application using Eclipse or Spring Tool Suite.
+   We would recommend using Spring Tool Suite to launch the backend application.
+
+4) Launch Spring Tool Suite using STS.exe file in the Spring Tool Suite folder which you have downloaded earlier.
+
+5) In STS, go to File --> Open Projects from File System
+
+6) In the dialog box which has opened, in the import source file browse the folder where you have checked out the backend application. This would automatically find the pom.xml file and in the "Import As" field, it will be written as Maven.
+
+7) Select Finish and this would load the backend application in Spring Tool Suite.
+
+8) Since your the entire Microservice catalog application, we need both the frontend and backend application running. Assuming the frontend application is up, it would be executing on port number 8080. So we would run the backend application on port 8081.
+
+9) Expand the project and go to src-->main-->resources. You will see the application.properties file in the path. Add one line to this file in the end. Copy and paste this in the file: server.port=8081. This would enable the project to launch on port 8081.
+
+10) Now our project setup is complete and we would just run the backend application. Go to run from the top toolbar and select the run command. This would launch up the backend application.
 
