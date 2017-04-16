@@ -48,3 +48,23 @@ Steps:-
 
 09) Now our project setup is complete and we would just run the backend application. Go to run from the top toolbar and select the run command. This would launch up the backend application.
 
+---
+
+# Setting up and running the project without Eclipse or Spring Tool Suite
+
+1) Since the backend project is a maven project, you need to install maven first in your machine. You can install maven from [here](https://maven.apache.org/download.cgi). On this page, under the files section you have the option of downloading maven from the link, checksum or signature. We recommend that you link on Binary zip archive file from the link column to download maven as a zip.
+
+2) After maven is downloaded, unzip maven folder and paste the entire folder in your program files directory in C drive. It is recommended to do but not necessary. You can still unzip the maven folder and keep it in the same place where it was downloaded.
+
+3) Now we need to setup the environment variables to let the system know the location for maven. Open the system environment variables and set the path variable to point to the location of the downloaded maven folder placed in program files. Edit the path variable and add the following line - C:\Program Files\apache-maven-3.5.0-bin\apache-maven-3.5.0\bin
+
+4) Hit ok twice to make sure the changes is reflected in the environment variables.
+
+5) Open git using the command line tool. Go to the destination folder on your computer where you want to check out the project.
+
+6) Type **git clone https://github.com/p632-sp-2017/microservice-catalog-backend.git**. This command will clone the backend repository. This will download the entire repository on your destination path.
+
+7) Open up the command prompt in your machine and navigate through the location where the checked out project is there.
+   For example: If your project in checked in C drive then cd C:\microservice-catalog-backend
+
+8) 
