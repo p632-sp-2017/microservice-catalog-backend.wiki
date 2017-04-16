@@ -44,7 +44,7 @@ Steps:-
 
 7) Select Finish and this would load the backend application in Spring Tool Suite.
 
-8) Since your the entire Microservice catalog application, we need both the frontend and backend application running. Assuming the frontend application is up, it would be executing on port number 8080. So we would run the backend application on port 8081.
+8) Since for the entire Microservice catalog application, we need both the frontend and backend application up and running. The frontend application will run on port 8080, it would be executing on port number 8080. So we would run the backend application on port 8081.
 
 09) Now our project setup is complete and we would just run the backend application. Go to run from the top toolbar and select the run command. This would launch up the backend application.
 
