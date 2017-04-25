@@ -77,5 +77,5 @@ Steps:-
 ---
 ### [Essential Meta Data](https://github.com/p632-sp-2017/microservice-catalog-backend/wiki/Essential-Meta-Data-to-be-set-in-your-Project)
 
-### [Functionality](https://github.com/p632-sp-2017/microservice-selfregister/wiki/Functionality)
+### [Functionality](https://github.com/p632-sp-2017/microservice-catalog-backend/wiki/Functionality)
 
