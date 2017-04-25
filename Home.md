@@ -24,7 +24,7 @@ To begin with:
 
 3) **Install Spring Tool Suite**: You can install Spring Tool Suite by clicking [here](https://spring.io/tools/sts/legacy). This page would give you a list of all the versions of the Spring Tool Suite along with installables for different operating systems as well. You can select any version of STS 3.8.2 or higher and the version for your appropriate operating system. Clicking on the appropriate version would download the zip package for you. Unzip the downloaded package and open the folder and execute the STS.exe file to launch Spring Tool Suite on your machine.
 
-4) **Install MongoDB**: You can install MongoDB by clicking [here](https://www.mongodb.com/download-center#community). This page would give installables specific to each operating system. Select the tab specific to your operating system and click on Download button which is highlighted in green. Once the 
+4) **Install MongoDB**: You can install MongoDB by clicking [here](https://www.mongodb.com/download-center#community). This page would give installables specific to each operating system. Select the tab specific to your operating system and click on Download button which is highlighted in green. Once you click on Download button, an installable would get download on your machine's downloads folder or target folder. 
 ---
 # **Getting Started with the Project Setup**
 
