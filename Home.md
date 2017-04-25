@@ -75,7 +75,7 @@ Steps:-
 9) type **java -jar target\mscatalog-1.0-SNAPSHOT.jar** This command would run the backend application.
 
 ---
-### [Essential Meta Data](https://github.com/p632-sp-2017/microservice-selfregister/wiki/Essential-Meta-Data-to-be-set-in-your-Project)
+### [Essential Meta Data](https://github.com/p632-sp-2017/microservice-catalog-backend/wiki/Essential-Meta-Data-to-be-set-in-your-Project)
 
 ### [Functionality](https://github.com/p632-sp-2017/microservice-selfregister/wiki/Functionality)
 
