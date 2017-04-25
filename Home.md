@@ -51,7 +51,7 @@ Steps:-
 09) Now our project setup is complete and we would just run the backend application. Go to run from the top toolbar and select the run command. This would launch up the backend application.
 
 ---
-# If the MongoDB database is stored Locally
+## If the MongoDB database is stored Locally
 
 You have already installed MongoDB from the steps given above. Now you need to setup the environment and run the mongoDB service.
 
