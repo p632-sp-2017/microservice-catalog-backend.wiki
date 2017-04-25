@@ -4,7 +4,7 @@ Welcome to the microservice-catalog-backend wiki!
 
 Microservice Catalog project provides a comprehensive list of all the microservices developed by the developers of UITS.
 
-MicroService-Catalog-Backend is an application that contains the backend assets of the project Microservice Catalog. The backend contains a Java Spring Boot application that holds the java code which calls a service to fetch the microservices data from the Mongo DB database. Apart from that it also contains methods to handle the bean validations for the microservice data as a part of Spring Boot features.
+* * MicroService-Catalog-Backend is an application that contains the backend assets of the project Microservice Catalog. The backend contains a Java Spring Boot application that holds the java code which calls a service to fetch the microservices data from the Mongo DB database. Apart from that it also contains methods to handle the bean validations for the microservice data as a part of Spring Boot features.
 
 This wiki page explains about the developer setup - stating all the necessary softwares required for creating the correct environment for the backend application and about how to get started with it.   
 
@@ -77,7 +77,7 @@ You have already installed MongoDB from the steps given above. Now you need to s
 
 # Setting up and running the project without Eclipse or Spring Tool Suite
 
-1) Since the backend project is a maven project, you need to install maven first on your machine. You can install maven from [here](https://maven.apache.org/download.cgi). On this page, under the files section, you have the option of downloading maven from the link, checksum or signature. We recommend that you click on Binary zip archive file from the link column to download maven as a zip.
+1) * Since the backend project is a maven project, you need to install maven first on your machine. You can install maven from [here](https://maven.apache.org/download.cgi). On this page, under the files section, you have the option of downloading maven from the link, checksum or signature. We recommend that you click on Binary zip archive file from the link column to download maven as a zip.
 
 2) After maven is downloaded, unzip maven folder and paste the entire folder in your program files directory in C drive. It is recommended to do but not necessary. You can still unzip the maven folder and keep it in the same place where it was downloaded.
 
