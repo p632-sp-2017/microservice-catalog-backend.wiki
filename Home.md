@@ -58,13 +58,16 @@ You have already installed MongoDB from the steps given above. Now you need to s
 # Setting up the MongoDB environment
 
 1) MongoDB requires a data directory to store all data. MongoDB’s default data directory path is the absolute path ```\data\db``` on the drive from which you start MongoDB. Create this folder by running the following command in a command 
-  prompt  
-   md \data\db  
+  prompt
+  
+         ```md \data\db```  
 
     You can even manually created the folder using GUI.  
 
 2) Start the MongoDB service by running the following command.  
+
     ```mongod.exe```  
+
    You need to go to the following path before executing the above command. The path is <MongoDBInstallation\bin>. For example "C:\Program Files\MongoDB\Server\3.4\bin (for Windows)
 
     The above command will run the mongoDB service and from the application basis you just need to start up the service.
