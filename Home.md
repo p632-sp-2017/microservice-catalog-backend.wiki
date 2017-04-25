@@ -66,7 +66,7 @@ You have already installed MongoDB from the steps given above. Now you need to s
 
 2) Start the MongoDB service by running the following command:  
 
-    ``` mongod.exe ```  
+        mongod.exe  
 
    You need to go to the following path before executing the above command. The path is <MongoDBInstallation\bin>. For 
    example "C:\Program Files\MongoDB\Server\3.4\bin (for Windows)
