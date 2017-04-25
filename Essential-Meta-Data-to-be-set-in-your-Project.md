@@ -5,7 +5,7 @@ This project is meant for a Spring Boot application, since self register require
 
 MongoDB uri:
 
-    spring.data.mongodb.uri= _url_
+    spring.data.mongodb.uri= __url__
 
 If the Mongo DB is hosted on server, you need to specify the location where it is hosted for example (spring.data.mongodb.uri=mongodb://silo.soic.indiana.edu:45678/p632e) else by default, it will assume mongo service is running locally.
 
