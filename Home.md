@@ -28,7 +28,7 @@ To begin with:
 ---
 # **Getting Started with the Project Setup**
 
-After downloading the required software, you now need to clone the backend repository to get the backend project. Before you proceed with cloning the repository, you need to install git in your system. You can access git from user-interface or through command line interface as well. 
+After downloading the required software, you now need to clone the backend repository to get the backend project. Before you proceed with cloning the repository, you need to install git in your system. You can access git from user-interface or through command line interface as well. Run the installation wizard and you would be able to successfully install mongoDB on your machine.
 
 Steps:-
 1) Open git using the command line tool. Go to the destination folder on your computer where you want to checkout the project.
@@ -49,6 +49,26 @@ Steps:-
 8) Since for the entire Microservice catalog application, we need both the frontend and backend application up and running. The frontend application will run on port 8080, it would be executing on port number 8080. So we would run the backend application on port 8081.
 
 09) Now our project setup is complete and we would just run the backend application. Go to run from the top toolbar and select the run command. This would launch up the backend application.
+
+---
+# If the MongoDB database is stored Locally
+
+You have already installed MongoDB from the steps given above. Now you need to setup the environment and run the mongoDB service.
+
+# Setting up the MongoDB environment
+
+1) MongoDB requires a data directory to store all data. MongoDB’s default data directory path is the absolute path ```\data\db``` on the drive from which you start MongoDB. Create this folder by running the following command in a Command Prompt
+
+md \data\db
+
+You can even manually created the folder using GUI.
+
+2) Start the MongoDB service by running the following command.
+   
+    ```mongod.exe```
+   You need to go to the following path before executing the above command. The path is <MongoDBInstallation\bin>. For example "C:\Program Files\MongoDB\Server\3.4\bin (for Windows)
+
+    The above command will run the mongoDB service and from the application basis you just need to start up the service.
 
 ---
 
