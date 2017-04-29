@@ -2,9 +2,9 @@ Welcome to the microservice-catalog-backend wiki!
 ---
 # Introduction:
 
-Microservice Catalog project provides a comprehensive list of all the microservices developed by the developers of UITS.
+Microservice Catalog project provides a comprehensive list of all the microservices developed by the developers of UITS. You may add a new microservice, edit it, search it through the user interface and also add a microservice using a self-registration mechanism.
 
-* MicroService-Catalog-Backend is an application that contains the backend assets of the project Microservice Catalog. The backend contains a Java Spring Boot application that holds the java code which calls a service to fetch the microservices data from the Mongo DB database. Apart from that it also contains methods to handle the bean validations for the microservice data as a part of Spring Boot features.
+This backend project is a Java Spring Boot application which calls a service to fetch the microservices data from the Mongo DB database. Apart from that it also contains methods to handle the bean validations for the microservice data as a part of Spring Boot features.
 
 This wiki page explains about the developer setup - stating all the necessary softwares required for creating the correct environment for the backend application and about how to get started with it.   
 
@@ -22,16 +22,18 @@ To begin with:
 
 2) **Install Eclipse Neon or higher**: You can install Eclipse Luna or higher by clicking [here](http://www.eclipse.org/downloads/packages/all). This page would give you a list of all the Eclipse releases. Choose the appropriate version which you want and click on the particular version like (Neon 1, Neon 1.RC2 etc). After clicking on the particular version, it will lead you to a list of all the packages available for that version. On this page, at the right-hand column for the **Eclipse IDE for Java EE Developers**, select the version according to the type of your operating system. The page offers Windows 32, 64 bit, Mac Cocoa 64-bit and Linux 32, 64-bit packages. Clicking on the appropriate version would download the zip package for you. Unzip the downloaded package and open the folder and execute the eclipse.exe file to launch eclipse on your machine.
 
-3) **Install Spring Tool Suite**: You can install Spring Tool Suite by clicking [here](https://spring.io/tools/sts/legacy). This page would give you a list of all the versions of the Spring Tool Suite along with installables for different operating systems as well. You can select any version of STS 3.8.2 or higher and the version for your appropriate operating system. Clicking on the appropriate version would download the zip package for you. Unzip the downloaded package and open the folder and execute the STS.exe file to launch Spring Tool Suite on your machine.
+**OR**
 
-4) **Install MongoDB**: You can install MongoDB by clicking [here](https://www.mongodb.com/download-center#community). This page would give installables specific to each operating system. Select the tab specific to your operating system and click on Download button which is highlighted in green. Once you click on Download button, an installable would get download on your machine's downloads folder or target folder. 
+2) **Install Spring Tool Suite**: You can install Spring Tool Suite by clicking [here](https://spring.io/tools/sts/legacy). This page would give you a list of all the versions of the Spring Tool Suite along with installables for different operating systems as well. You can select any version of STS 3.8.2 or higher and the version for your appropriate operating system. Clicking on the appropriate version would download the zip package for you. Unzip the downloaded package and open the folder and execute the STS.exe file to launch Spring Tool Suite on your machine.
+
+3) **Install MongoDB**: You can install MongoDB by clicking [here](https://www.mongodb.com/download-center#community). This page would give installables specific to each operating system. Select the tab specific to your operating system and click on Download button which is highlighted in green. Once you click on Download button, an installable would get download on your machine's downloads folder or target folder. 
 ---
 # **Getting Started with the Project Setup**
 
 After downloading the required software, you now need to clone the backend repository to get the backend project. Before you proceed with cloning the repository, you need to install git in your system. You can access git from user-interface or through command line interface as well. Run the installation wizard and you would be able to successfully install mongoDB on your machine.
 
 Steps:-
-1) Open git using the command line tool. Go to the destination folder on your computer where you want to checkout the project.
+1) Open git using the command line tool. Go to the destination folder on your computer where you want to check out the project.
 
 2) Type **git clone https://github.com/p632-sp-2017/microservice-catalog-backend.git**. This command will clone the backend repository. This will download the entire repository on your destination path.
 
